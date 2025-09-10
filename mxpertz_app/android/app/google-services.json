@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "471856132165",
+    "project_id": "mxpertzappnew",
+    "storage_bucket": "mxpertzappnew.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:471856132165:android:a2c81b0cfb0ecf307c732c",
+        "android_client_info": {
+          "package_name": "com.example.mxpertz_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAvvTik0tgn8O5Jhqt8kOmqVb2bZc4asag"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
